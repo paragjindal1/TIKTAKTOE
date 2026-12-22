@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "airc20": {
+      "type": "http",
+      "url": "https://airc20.com/mcp"
+    }
+  }
+}
